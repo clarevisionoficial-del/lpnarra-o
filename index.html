@@ -82,8 +82,25 @@ video{max-width:100%}
   #barra-compra .cta{width:auto !important;font-size:15px;padding:14px 18px}
 }
 </style>
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '2377946342610508');
+fbq('track', 'PageView');
+</script>
+<!-- End Meta Pixel Code -->
 </head>
 <body>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=2377946342610508&ev=PageView&noscript=1"
+/></noscript>
 <div style="font-family: Inter, system-ui, sans-serif; color: #17120F; background: #FFF7E6; width: 100%; overflow: hidden">
 
 <!-- TOPO -->
@@ -307,5 +324,10 @@ video{max-width:100%}
 
 </div>
 <div id="barra-compra"><div style="color:#FFFFFF;line-height:1.15;font-family:Inter,sans-serif"><strong style="font-family:'Archivo Black',sans-serif;font-size:18px;color:#FFC21A">R$ 68,90</strong><span style="display:block;font-size:12px;color:#E9DCCB">por mês · 7 dias de garantia</span></div><a href="https://link.syncpayments.com.br/vAAA1O" class="cta">Quero meu acesso</a></div>
+<script>
+document.querySelectorAll('a[href*="syncpayments.com.br"]').forEach(function(a){
+  a.addEventListener('click',function(){ if(window.fbq) fbq('track','InitiateCheckout',{value:68.90,currency:'BRL'}); });
+});
+</script>
 </body>
 </html>
